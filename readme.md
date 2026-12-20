@@ -60,3 +60,9 @@ func _ready():
     var params = GGT.get_current_scene_data().params
     print(params.level)
 ```
+
+---
+
+## Credits
+
+This project is based on [Godot Game Template](https://github.com/crystal-bit/godot-game-template) by [Crystal Bit](https://github.com/crystal-bit), used under the [MIT License](license.txt).
