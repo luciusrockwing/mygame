@@ -1,4 +1,4 @@
-# LANGUAGE translation for godot-game-template for the following files:
+# LANGUAGE translation for mygame for the following files:
 # res://scenes/menu/menu.tscn
 #
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -6,7 +6,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: godot-game-template\n"
+"Project-Id-Version: mygame\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 #: scenes/menu/menu.tscn
-msgid "Godot Game Template"
+msgid "mygame"
 msgstr ""
 
 #: scenes/menu/menu.tscn
@@ -123,9 +123,6 @@ msgstr "MENÙ PRINCIPALE"
 #: scenes/gameplay/pause-layer/pause-layer.tscn
 msgid "Pause: ESC (keyboard) or START button (joypad)"
 msgstr "Pausa: ESC (tastiera) oppure pulsante START (joypad)"
-
-msgid "godot-game-template"
-msgstr ""
 
 #~ msgctxt "menu"
 #~ msgid "FPS Limit Active"

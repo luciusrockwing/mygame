@@ -53,7 +53,7 @@ grow_vertical = 2
 layout_mode = 2
 theme_override_fonts/font = ExtResource("4")
 theme_override_font_sizes/font_size = 60
-text = "Godot Game Template"
+text = "mygame"
 uppercase = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Control" unique_id=737419068]
@@ -167,7 +167,7 @@ layout_mode = 2
 [node name="RichTextLabel" type="RichTextLabel" parent="Help/MarginContainer" unique_id=1170172205]
 layout_mode = 2
 bbcode_enabled = true
-text = "Welcome to the [b]Godot Game Template[/b], [color=#7af]GGT[/color] in short!
+text = "Welcome to [b]mygame[/b]!
 
 Some debug shortcuts that you can use are:
 
@@ -181,5 +181,4 @@ You can check the release type in the bottom left corner."
 [connection signal="pressed" from="MarginContainer/Control/VBoxContainer/PlayButton" to="." method="_on_PlayButton_pressed"]
 [connection signal="pressed" from="MarginContainer/Control/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="MarginContainer/Control/VBoxContainer/ExitButton" to="." method="_on_ExitButton_pressed"]
-[connection signal="confirm_button_clicked" from="SettingsMenu" to="." method="_on_settings_menu_confirm_button_clicked"]
 [connection signal="visibility_changed" from="SettingsMenu" to="." method="_on_settings_menu_visibility_changed"]
